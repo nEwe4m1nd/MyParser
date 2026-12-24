@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IVector/IVector.vcxproj" Id="415f1f15-bf4c-4181-b2da-d19273c41e6c" />
+</Solution>

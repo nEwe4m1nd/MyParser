@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyParser/MyParser.vcxproj" Id="8807d1a6-1407-474c-9a5d-191b58d75f99" />
+</Solution>

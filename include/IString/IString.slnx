@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IString/IString.vcxproj" Id="9ad0c713-179f-4d59-9c8e-fc678b798b7c" />
+</Solution>
